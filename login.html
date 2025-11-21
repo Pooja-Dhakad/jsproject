@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    <h1>Login</h1>
+    user_id:<input type="text" id="d1"><br><br>
+    user_pwd:<input type="text" id="d2"><br><br>
+    <button type="text" onclick="login()">Login</button>
+    <p>don't have account Create new account <a href="signup.html"> Signup</a></p>
+    <script>
+        function login(){
+            let user_id=document.getElementById("d1").value 
+            let user_pwd=document.getElementById("d2").value
+
+            let uid=localStorage.getItem("create_id")
+            let upwd=localStorage.getItem("create_pwd")
+            if (
+                user_id===uid && user_pwd===upwd)
+                {
+                    location.href="exam.html"
+            }
+            else{
+                alert("check user id and password")
+            }
+
+        }
+    </script>
+</body>
+</html>

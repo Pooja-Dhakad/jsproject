@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h>well come to exam</h>
+    <p>Q(1). What is the capital of France?</p>
+<p>A. Berlin <br> B. Paris <br> C. Madrid <br> D. Rome</p>
+Ans: <input type="text" id="d1"><br><br>
+
+<p>Q(2). Which planet is known as the Red Planet?</p>
+<p>A. Earth <br> B. Venus <br> C. Mars <br> D. Jupiter</p>
+Ans: <input type="text" id="d2"><br><br>
+
+<p>Q(3). Who wrote the play "Romeo and Juliet"?</p>
+<p>A. Charles Dickens <br> B. William Shakespeare <br> C. Mark Twain <br> D. Leo Tolstoy</p>
+Ans: <input type="text" id="d3"><br><br>
+
+<p>Q(4). What is the largest mammal?</p>
+<p>A. Elephant <br> B. Blue Whale <br> C. Giraffe <br> D. Hippopotamus</p>
+Ans: <input type="text" id="d4"><br><br>
+
+<p>Q(5). Which gas do plants absorb during photosynthesis?</p>
+<p>A. Oxygen <br> B. Nitrogen <br> C. Carbon Dioxide <br> D. Hydrogen</p>
+Ans: <input type="text" id="d5"><br><br>
+
+<button type="text" id="c1" onclick="submit()"> Submit</button>
+<button type="text" id="c2" onclick="result()"> Result</button>
+<p type="text" id="result1"></p> 
+<script>
+    let correctans=0
+    let wrongans=0
+    let total=0
+    function submit(){
+        
+        let ans1=document.getElementById("d1").value 
+        if (ans1==="b" || ans1==="B" || ans1==="Paris"){
+            correctans=correctans+1
+        }
+        else{wrongans=+1}
+
+        let ans2=document.getElementById("d2").value 
+        if (ans2==="c" || ans2==="C"){
+            correctans=correctans+1
+        }
+        else{wrongans=+1}
+
+        let ans3=document.getElementById("d3").value 
+        if (ans3==="b" || ans3==="B" ){
+            correctans=correctans+1
+        }
+        else{wrongans=+1}
+
+        let ans4=document.getElementById("d4").value 
+        if (ans4==="b" || ans4==="B" ){
+            correctans=correctans+1
+        }
+        else{wrongans=+1}
+
+        let ans5=document.getElementById("d5").value 
+        if (ans5==="c" || ans5==="C" ){
+            correctans=correctans+1
+        }
+        else{wrongans=+1}
+
+        total=(correctans*4)-wrongans
+        document.getElementById("result1").innerHTML="submit succussful"
+        // document.getElementById("result1").innerHTML=total
+
+
+    }
+    function result(){
+        document.getElementById("result1").innerHTML="totalmarks="+total
+
+    }
+</script>
+</body>
+</html>
